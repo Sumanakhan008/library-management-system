@@ -1,55 +1,21 @@
-<div align="center">
-  <h1>📚 Library Management System</h1>
-  <p><strong>A small library workflow for looking up books and tracking borrowing and returns.</strong></p>
-  <p><img src="https://img.shields.io/badge/Status-Planned-f59e0b?style=for-the-badge" alt="Status: Planned" /> <img src="https://img.shields.io/badge/Project-Learning%20Build-7c3aed?style=for-the-badge" alt="Learning project" /></p>
-</div>
+<div align="center"><h1>📚 Page & Pine — Library Management</h1><p><strong>A sample catalogue for tracking titles, borrowers, checkouts, and returns.</strong></p><p><img src="https://img.shields.io/badge/Status-Front--end%20MVP-bd7439?style=for-the-badge" alt="Front-end MVP"></p></div>
 
-> 🚧 **Status: Planned.** This repository currently documents the project brief; application code has not started yet. The proposed stack may change as the project is built.
+## Features
 
-## 🧭 Project overview
+- Browse and search the fictional book catalogue
+- Add a title, author, genre, and optional shelf code
+- Check books out to a fictional borrower and return them
+- Filter available books and current loans
+- Keep data in browser `localStorage` or restore the starter catalogue
 
-A small library workflow for looking up books and tracking borrowing and returns. Use sample book and member data while building this educational project.
+## Tech stack
 
-## ✨ Planned features
+HTML, CSS, vanilla JavaScript, and browser `localStorage`.
 
-- Search and filter a sample book catalogue
-- Track member records using fictional data
-- Record checkouts, returns, and due dates
-- Summarize available and borrowed books
+## Run locally
 
-## 🧱 Proposed tech stack
+Open `index.html` in a modern browser. No install step is required.
 
-| Area | Planned tools | Purpose |
-|---|---|---|
-| Front end | HTML · CSS · JavaScript · Bootstrap | Build a responsive, accessible interface |
-| Back end | Node.js · Express | Add application routes and business logic |
-| Database | MongoDB | Store demo records during the learning build |
-| Version control | Git · GitHub | Track progress and document changes |
+## Demo note
 
-## 🎯 Learning goals
-
-Practice search, relational thinking, inventory states, and dashboard summaries.
-
-## 🗺️ Build roadmap
-
-- [ ] Confirm requirements and sketch the main screens
-- [ ] Build the responsive front-end experience
-- [ ] Add the server routes and data storage
-- [ ] Add validation, loading, empty, and error states
-- [ ] Add setup instructions and screenshots after implementation
-
-## 📸 Screenshots
-
-Screenshots will be added after the interface exists.
-
-## ▶️ Run locally
-
-Not available yet: this repository contains the plan only. Local setup steps will be added when implementation begins.
-
-## 🔎 Project note
-
-Use sample book and member data while building this educational project.
-
----
-
-<div align="center"><sub>Built as part of Sumana Khan’s full-stack web development learning roadmap · <a href="https://github.com/Sumanakhan008">GitHub profile</a></sub></div>
+Borrower and book records are fictional. This prototype is not a real library account system.
